@@ -1,0 +1,1 @@
+export default function page() { return <div className="p-10 text-center"><h1 className="text-3xl font-bold text-red-600">Generation Failed</h1><p>This page (app/page.tsx) failed to generate. Please regenerate or edit manually.</p></div>; }
